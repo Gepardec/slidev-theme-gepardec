@@ -31,7 +31,7 @@ import CornerSpots from '../components/CornerSpots.vue'
 .statement-content :deep(h1) {
   font-size: var(--gepardec-text-2xl);
   line-height: 1.1;
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   font-weight: 400;
 }
 
@@ -45,7 +45,7 @@ import CornerSpots from '../components/CornerSpots.vue'
    layout's own — it supports the sentence above it and still has to carry. */
 .statement-content :deep(p) {
   font-size: var(--gepardec-text-lg);
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   margin-top: 1.5rem;
 }
 </style>
