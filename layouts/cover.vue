@@ -5,7 +5,7 @@ import CheetahSujet from '../components/CheetahSujet.vue'
 </script>
 
 <template>
-  <div class="gepardec-cover slidev-layout">
+  <div class="gepardec-cover gepardec-dark slidev-layout">
     <CheetahSujet />
 
     <!--

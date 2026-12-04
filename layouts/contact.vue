@@ -48,7 +48,7 @@ const segments = (path: string) =>
 </script>
 
 <template>
-  <div class="gepardec-contact gepardec-headline slidev-layout">
+  <div class="gepardec-contact gepardec-headline gepardec-dark slidev-layout">
     <!-- The Kontakt slide shares the title slide's background in the master. -->
     <CheetahSujet />
 

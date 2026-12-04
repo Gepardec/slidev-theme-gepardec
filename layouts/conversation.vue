@@ -216,9 +216,9 @@ watch($clicks, remeasure)
   pointer-events: none;
   background: linear-gradient(
     to bottom,
-    var(--gepardec-black) 12%,
-    rgba(0, 0, 0, 0.85) 45%,
-    rgba(0, 0, 0, 0) 100%
+    var(--gepardec-surface) 12%,
+    rgba(var(--gepardec-surface-rgb), 0.85) 45%,
+    rgba(var(--gepardec-surface-rgb), 0) 100%
   );
   opacity: 0;
   transition: opacity 240ms ease;
@@ -235,7 +235,7 @@ watch($clicks, remeasure)
   right: 0;
   z-index: 5;
   padding: 0.1rem 0 0.3rem 0.6rem;
-  background: var(--gepardec-black);
+  background: var(--gepardec-surface);
 }
 
 .conv-foot {

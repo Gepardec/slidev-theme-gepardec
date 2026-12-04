@@ -63,7 +63,7 @@
 .chat-turn__meta {
   font-weight: 400;
   letter-spacing: 0.04em;
-  color: var(--gepardec-gray-muted);
+  color: var(--gepardec-ink-muted);
   text-transform: none;
 }
 
@@ -125,14 +125,14 @@
 
 /* Inline code, quieter than the master's. On a content slide `code` is a
    boxed yellow chip and there are two of them; a transcript sentence can
-   carry six, and six chips is a rash rather than an emphasis. Same yellow,
-   no box. */
+   carry six, and six chips is a rash rather than an emphasis. Same face as
+   inline code elsewhere — yellow on black, black on white — no box. */
 .chat-turn__body :not(pre) > code {
   background: transparent;
   border: 0;
   padding: 0;
   font-size: 0.9em;
-  color: var(--gepardec-yellow);
+  color: var(--gepardec-code-inline);
 }
 
 /* A tool turn already is a code ground with a yellow rule down its edge, so
@@ -158,7 +158,7 @@
 }
 
 .chat-turn--user .chat-turn__body {
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   font-weight: 500;
 }
 
@@ -166,15 +166,15 @@
 .chat-turn--agent {
   margin-left: var(--gepardec-chat-indent);
   border-left-width: var(--gepardec-chat-rule-agent);
-  border-left-color: rgba(255, 255, 255, 0.28);
+  border-left-color: rgba(var(--gepardec-ink-rgb), 0.28);
 }
 
 .chat-turn--agent .chat-turn__cap {
-  color: var(--gepardec-gray-muted);
+  color: var(--gepardec-ink-muted);
 }
 
 .chat-turn--agent .chat-turn__body {
-  color: var(--gepardec-gray-text);
+  color: var(--gepardec-ink-soft);
 }
 
 /* --- Tool call ----------------------------------------------------------- */
@@ -194,7 +194,7 @@
   font-family: var(--gepardec-font-mono);
   font-size: calc(var(--gepardec-chat-body) * 0.82);
   line-height: 1.45;
-  color: var(--gepardec-gray-text);
+  color: var(--gepardec-ink-soft);
 }
 
 .chat-turn--tool .chat-turn__body p {

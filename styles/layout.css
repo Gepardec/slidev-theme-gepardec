@@ -61,13 +61,81 @@
 }
 
 /* ------------------------------------------------------------------------
+   Colour schema
+
+   The theme follows Slidev's own `colorSchema`: dark by default, white when a
+   deck sets `colorSchema: light` in its headmatter. Slidev puts `dark` on
+   <html> for the one and leaves it off for the other, so that class is the
+   only switch — nothing here reads a prop or a flag of the theme's own.
+
+   Everything that changes between the two is one of these tokens. Rules
+   elsewhere read the token, never the palette colour behind it, so a rule
+   written once serves both grounds.
+
+   `cover`, `section` and `contact` carry the cheetah sujet, which is drawn on
+   black and dissolves into it — so those three stay dark on a white deck,
+   as they do in the master. They put `gepardec-dark` on their root, which
+   restates the dark values for everything inside them.
+   ------------------------------------------------------------------------ */
+:root,
+.gepardec-dark {
+  /* The slide ground, and its channels for a translucent wash of it. */
+  --gepardec-surface:      var(--gepardec-black);
+  --gepardec-surface-rgb:  0, 0, 0;
+  /* Body copy, and its channels for hairlines drawn in it. */
+  --gepardec-ink:          var(--gepardec-white);
+  --gepardec-ink-rgb:      255, 255, 255;
+  /* Secondary copy — a lead paragraph, a nested list, an agent's turn. */
+  --gepardec-ink-soft:     var(--gepardec-gray-text);
+  /* Captions, meta lines, ground already covered. */
+  --gepardec-ink-muted:    var(--gepardec-gray-muted);
+  /* The face of inline code. */
+  --gepardec-code-inline:  var(--gepardec-yellow);
+  /* The footer logo comes in two official renderings; one is shown. */
+  --gepardec-logo-negative: block;
+  --gepardec-logo-positive: none;
+  /* The corner spots belong to the dark ground only; a white slide carries
+     none. The slides that stay dark on a white deck keep theirs. */
+  --gepardec-spots: block;
+}
+
+/* A code block's ground and plain text follow the deck, never a slide's
+   `gepardec-dark`: Slidev picks the Shiki token colours from the schema on
+   <html>, so a block restated dark on a white deck would set light-theme
+   tokens on a black ground. Declared on :root only for that reason. */
+:root {
+  --gepardec-code-surface: #111111;
+  --gepardec-code-ink:     #e6e6e6;
+}
+
+/* Regular copy is black and highlights keep the brand yellow — headlines,
+   `strong`, links, markers. Muted copy is a step darker than on black, so a
+   caption still reads on white. */
+html:not(.dark) {
+  --gepardec-surface:      var(--gepardec-white);
+  --gepardec-surface-rgb:  255, 255, 255;
+  --gepardec-ink:          var(--gepardec-black);
+  --gepardec-ink-rgb:      0, 0, 0;
+  --gepardec-ink-soft:     var(--gepardec-black);
+  --gepardec-ink-muted:    #6e6e6e;
+  --gepardec-code-surface: #f5f5f5;
+  --gepardec-code-ink:     #1a1a1a;
+  /* Yellow type on a yellow wash all but vanishes on white; the wash and
+     the frame carry the yellow instead. */
+  --gepardec-code-inline:  var(--gepardec-black);
+  --gepardec-logo-negative: none;
+  --gepardec-logo-positive: block;
+  --gepardec-spots: none;
+}
+
+/* ------------------------------------------------------------------------
    Global slide chrome
    ------------------------------------------------------------------------ */
 .slidev-layout {
   /* Slidev redefines its code tokens under `html.dark`, which outranks a bare
      :root — declared here they win for everything on the slide, no !important. */
-  --slidev-code-background: #111111;
-  --slidev-code-foreground: #e6e6e6;
+  --slidev-code-background: var(--gepardec-code-surface);
+  --slidev-code-foreground: var(--gepardec-code-ink);
   /* Slidev's own code sizing — 12 px on 18 px leading — is deliberately left
      alone. It is the one thing on a content slide that is not read from the
      back of the room but pointed at, and it is what a slide has least room
@@ -75,8 +143,8 @@
      at this size. Scaling it with the body copy bought nothing and cost a
      listing its blank lines. */
 
-  background-color: var(--gepardec-black);
-  color: var(--gepardec-white);
+  background-color: var(--gepardec-surface);
+  color: var(--gepardec-ink);
   font-family: var(--gepardec-font-body);
   font-style: italic;
   font-weight: 400;
@@ -123,7 +191,7 @@
   font-size: var(--gepardec-text-xs);
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--gepardec-gray-muted);
+  color: var(--gepardec-ink-muted);
 }
 
 /* Scoped under `.slidev-layout` to outrank the theme's own `strong`, which
@@ -152,8 +220,8 @@
    weight carry the last level instead of size. */
 .slidev-layout h1 { font-size: var(--gepardec-text-2xl); line-height: 1.1; }
 .slidev-layout h2 { font-size: var(--gepardec-text-xl);  line-height: 1.15; }
-.slidev-layout h3 { font-size: var(--gepardec-text-lg);  line-height: 1.2;  color: var(--gepardec-white); }
-.slidev-layout h4 { font-size: var(--gepardec-text-md);  line-height: 1.25; color: var(--gepardec-white); }
+.slidev-layout h3 { font-size: var(--gepardec-text-lg);  line-height: 1.2;  color: var(--gepardec-ink); }
+.slidev-layout h4 { font-size: var(--gepardec-text-md);  line-height: 1.25; color: var(--gepardec-ink); }
 
 /* Master content headline — the uppercase yellow headline the corporate master
    puts on its content slides. Layouts opt in with `gepardec-headline` on their
@@ -177,7 +245,7 @@
 
 .slidev-layout p,
 .slidev-layout li {
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
 }
 
 .slidev-layout p {
@@ -197,7 +265,7 @@
    set larger under one outranks the h3 that follows it. */
 .slidev-layout h1 + p {
   font-size: 1.22em;
-  color: var(--gepardec-gray-text);
+  color: var(--gepardec-ink-soft);
   margin-top: 0.5em;
   margin-bottom: 0.8em;
 }
@@ -211,7 +279,7 @@
    upright, the way a book sets emphasis inside an italic passage. Where a
    layout has already set its copy upright, it turns emphasis back to italic. */
 .slidev-layout em {
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   font-style: normal;
 }
 
@@ -233,7 +301,7 @@
   border-left: 3px solid var(--gepardec-yellow);
   padding-left: 0.9em;
   margin: 0.9em 0;
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
 }
 
 .slidev-layout table {
@@ -244,7 +312,7 @@
 .slidev-layout td {
   text-align: left;
   padding: 0.45em 0.7em;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(var(--gepardec-ink-rgb), 0.1);
 }
 .slidev-layout th {
   color: var(--gepardec-yellow);
@@ -295,18 +363,40 @@
   pointer-events: none;
   z-index: 1;
   user-select: none;
+  display: var(--gepardec-spots);
 }
 
 /* ------------------------------------------------------------------------
-   Footer logo — uses GEPARDEC_Logo_RGB_neg.png asset
+   Footer logo — the master's two official renderings: the negative logo
+   (GEPARDEC_Logo_RGB_neg) on a dark ground, the positive one
+   (GEPARDEC_logo_RGB_hellerhg) on a light ground. The colour schema tokens
+   decide which one is shown.
    ------------------------------------------------------------------------ */
 .gepardec-footer-logo {
   position: absolute;
-  right: 2.2%;
-  bottom: 3%;
   pointer-events: none;
   user-select: none;
-  height: 11%;
   width: auto;
   z-index: 2;
+}
+
+.gepardec-footer-logo--negative {
+  display: var(--gepardec-logo-negative);
+  right: 2.2%;
+  bottom: 3%;
+  height: 11%;
+}
+
+/* The positive file is the bare wordmark — no tagline, no margin — while the
+   negative one is a 968x427 canvas with the wordmark at x 47–921, y 46–288 and
+   the tagline under it. Same wordmark proportions (3.60:1) in both, so this
+   one is placed where the negative one's wordmark lands, worked out on
+   Slidev's 980x551.25 canvas: 6.260% high, its right edge 2.866% and its
+   baseline 6.556% in from the slide's corner. The tagline is not part of the
+   positive rendering and is not added. */
+.gepardec-footer-logo--positive {
+  display: var(--gepardec-logo-positive);
+  right: 2.866%;
+  bottom: 6.556%;
+  height: 6.26%;
 }

@@ -17,7 +17,7 @@ withDefaults(
 </script>
 
 <template>
-  <div class="gepardec-section slidev-layout">
+  <div class="gepardec-section gepardec-dark slidev-layout">
     <!-- The master reuses one background for the title slide and the
          "Zwischenfolie", so the placement comes from the shared component. -->
     <CheetahSujet :variant="variant" />
