@@ -96,9 +96,9 @@
   /* The footer logo comes in two official renderings; one is shown. */
   --gepardec-logo-negative: block;
   --gepardec-logo-positive: none;
-  /* The corner spots are a dark grey: a whisper on black, and on white they
-     have to be thinned to say the same thing. */
-  --gepardec-spots-opacity: 1;
+  /* The corner spots belong to the dark ground only; a white slide carries
+     none. The slides that stay dark on a white deck keep theirs. */
+  --gepardec-spots: block;
 }
 
 /* Regular copy is black and highlights keep the brand yellow — headlines,
@@ -118,7 +118,7 @@ html:not(.dark) {
   --gepardec-code-inline:  var(--gepardec-black);
   --gepardec-logo-negative: none;
   --gepardec-logo-positive: block;
-  --gepardec-spots-opacity: 0.1;
+  --gepardec-spots: none;
 }
 
 /* ------------------------------------------------------------------------
@@ -356,7 +356,7 @@ html:not(.dark) {
   pointer-events: none;
   z-index: 1;
   user-select: none;
-  opacity: var(--gepardec-spots-opacity);
+  display: var(--gepardec-spots);
 }
 
 /* ------------------------------------------------------------------------

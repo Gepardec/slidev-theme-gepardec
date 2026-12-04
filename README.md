@@ -8,7 +8,7 @@ A [Slidev](https://sli.dev) theme matching the Gepardec brand:
   bundled with the theme — decks render and export offline, no Google Fonts request
 - `*Emphasis*` inverts against the italic body copy and sets upright
 - `//` bullet markers in yellow, white content text (black on a light deck)
-- `gepardec` logo and corner spots on every slide; cheetah sujet on cover/section/contact
+- `gepardec` logo on every slide, corner spots on every dark one; cheetah sujet on cover/section/contact
 - No bordered content boxes — clean, minimal aesthetic
 
 ## Layouts
@@ -28,7 +28,7 @@ A [Slidev](https://sli.dev) theme matching the Gepardec brand:
 | `document`   | A long markdown document, section by section down an index rail. |
 
 Every layout carries the footer logo and the corner spots, as the corporate
-master does. `cover`, `section`, and `contact` add the cheetah sujet — all three
+master does — on a light deck the spots are left off every white slide. `cover`, `section`, and `contact` add the cheetah sujet — all three
 share the master's single background placement, from one `CheetahSujet`
 component.
 
@@ -613,8 +613,9 @@ colorSchema: light
 
 Regular copy turns black; highlights keep the brand yellow — headlines,
 `**bold**`, links, the `//` markers, table headers. Code blocks, Mermaid
-diagrams, the footer logo and the corner spots switch with it. The footer
-carries the master's positive logo, which has no tagline under the wordmark.
+diagrams and the footer logo switch with it, and the corner spots are left
+off. The footer carries the master's positive logo, which has no tagline under
+the wordmark.
 
 `cover`, `section` and `contact` **stay dark** on a light deck, as they do in
 the master: the cheetah sujet is drawn on black and dissolves into it. Every
