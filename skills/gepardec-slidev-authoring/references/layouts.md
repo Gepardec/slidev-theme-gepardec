@@ -101,8 +101,8 @@ colorSchema: light
   sujet is drawn on black. Every other layout follows the deck. There is no
   way to make one of those three white, or another layout dark; that follows
   the master.
-- Code blocks, Mermaid diagrams, the footer logo and the corner spots follow
-  on their own. Do not add `style` lines or colours to make a diagram or a
+- Code blocks, Mermaid diagrams and the footer logo follow on their own, and
+  white slides carry no corner spots — the three dark ones keep theirs. Do not add `style` lines or colours to make a diagram or a
   slide "work on white".
 - `colorSchema: auto` follows the viewer's system setting and Slidev's
   dark-mode toggle; `dark` (or leaving it out) is the default.
