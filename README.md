@@ -622,7 +622,9 @@ the master: the cheetah sujet is drawn on black and dissolves into it. Every
 other layout follows the deck.
 
 `colorSchema: auto` works too — the deck then follows the viewer's system
-setting and Slidev's dark-mode toggle.
+setting and Slidev's dark-mode toggle. Mermaid diagrams are the exception:
+Slidev reads the theme's Mermaid setup once per page load, so after toggling
+mid-session they keep the palette they loaded with until the page reloads.
 
 ## Type scale
 

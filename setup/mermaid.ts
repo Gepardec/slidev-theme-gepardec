@@ -9,9 +9,14 @@ import { defineMermaidSetup } from '@slidev/types'
  * The colours are literals rather than the `--gepardec-*` tokens: Mermaid's
  * `base` theme derives its shades from these strings in JavaScript, where a
  * CSS variable is not a colour it can parse. That is also why the schema is
- * read from Slidev's `useDarkMode` rather than from the stylesheet — Slidev
- * calls this setup on every render, and its Mermaid component re-renders when
- * the schema changes.
+ * read from Slidev's `useDarkMode` rather than from the stylesheet.
+ *
+ * Slidev runs this setup once per page load and caches the result, so the
+ * palette is fixed at load. That is exact for a deck that sets `dark` or
+ * `light`; under `colorSchema: auto`, a mid-session toggle keeps the loaded
+ * palette until a reload. Following the toggle live would mean a Mermaid
+ * renderer of the theme's own — its own `mermaid` dependency beside Slidev's —
+ * which one edge case does not pay for.
  *
  * `look`, `layout` and `flowchart` are explicit because Mermaid 12 (from
  * Slidev 53) otherwise defaults to `neo` (drop shadows), `elk` (angular edges,

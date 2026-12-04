@@ -89,9 +89,7 @@
   --gepardec-ink-soft:     var(--gepardec-gray-text);
   /* Captions, meta lines, ground already covered. */
   --gepardec-ink-muted:    var(--gepardec-gray-muted);
-  /* Code: the block's ground and plain text, and the face of inline code. */
-  --gepardec-code-surface: #111111;
-  --gepardec-code-ink:     #e6e6e6;
+  /* The face of inline code. */
   --gepardec-code-inline:  var(--gepardec-yellow);
   /* The footer logo comes in two official renderings; one is shown. */
   --gepardec-logo-negative: block;
@@ -99,6 +97,15 @@
   /* The corner spots belong to the dark ground only; a white slide carries
      none. The slides that stay dark on a white deck keep theirs. */
   --gepardec-spots: block;
+}
+
+/* A code block's ground and plain text follow the deck, never a slide's
+   `gepardec-dark`: Slidev picks the Shiki token colours from the schema on
+   <html>, so a block restated dark on a white deck would set light-theme
+   tokens on a black ground. Declared on :root only for that reason. */
+:root {
+  --gepardec-code-surface: #111111;
+  --gepardec-code-ink:     #e6e6e6;
 }
 
 /* Regular copy is black and highlights keep the brand yellow — headlines,

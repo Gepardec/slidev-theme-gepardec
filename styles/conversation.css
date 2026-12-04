@@ -125,14 +125,14 @@
 
 /* Inline code, quieter than the master's. On a content slide `code` is a
    boxed yellow chip and there are two of them; a transcript sentence can
-   carry six, and six chips is a rash rather than an emphasis. Same yellow,
-   no box. */
+   carry six, and six chips is a rash rather than an emphasis. Same face as
+   inline code elsewhere — yellow on black, black on white — no box. */
 .chat-turn__body :not(pre) > code {
   background: transparent;
   border: 0;
   padding: 0;
   font-size: 0.9em;
-  color: var(--gepardec-yellow);
+  color: var(--gepardec-code-inline);
 }
 
 /* A tool turn already is a code ground with a yellow rule down its edge, so
