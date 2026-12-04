@@ -105,7 +105,8 @@ colorSchema: light
   white slides carry no corner spots — the three dark ones keep theirs. Do not add `style` lines or colours to make a diagram or a
   slide "work on white".
 - `colorSchema: auto` follows the viewer's system setting and Slidev's
-  dark-mode toggle; `dark` (or leaving it out) is the default.
+  dark-mode toggle (Mermaid diagrams pick their palette at page load and keep
+  it until a reload); `dark` (or leaving it out) is the default.
 
 ---
 
