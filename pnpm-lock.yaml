@@ -199,11 +199,11 @@ importers:
         version: 53.5.2(@nuxt/kit@3.21.11)(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(katex@0.19.1)(mermaid@12.4.1)(monaco-editor@0.57.0)(rolldown@1.5.1)(srvx@1.0.11)(supports-color@7.2.0)(typescript@6.0.3)(vite@8.4.4(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1))
     devDependencies:
       '@commitlint/cli':
-        specifier: 21.2.4
-        version: 21.2.4(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(typescript@6.0.3)
+        specifier: 21.3.0
+        version: 21.3.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(typescript@6.0.3)
       '@commitlint/config-conventional':
-        specifier: 21.2.4
-        version: 21.2.4
+        specifier: 21.3.0
+        version: 21.3.0
       '@slidev/cli':
         specifier: 53.1.0
         version: 53.1.0(@nuxt/kit@3.21.11)(@oxc-project/types@0.163.0)(@types/markdown-it@14.2.0)(@types/node@22.20.8)(@vitejs/devtools-kit@0.7.6(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(srvx@1.0.11)(vite@8.4.4(@types/node@22.20.8)(jiti@2.7.0)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.48)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(lightningcss@1.33.0)(markdown-it@14.3.4)(oxc-parser@0.153.0)(playwright-chromium@1.65.1)(postcss@8.5.35)(rolldown@1.5.1)(srvx@1.0.11)(supports-color@7.2.0)
@@ -407,13 +407,13 @@ packages:
       '@types/markdown-it': '*'
       markdown-it: ^14.0.0
 
-  '@commitlint/cli@21.2.4':
-    resolution: {integrity: sha512-g3M/wrQdElqGH5vROIeL2QiYIxrzqUkhCgsDyDlWfKEyQdCt10OyMB28W2cJtpZ+VNGMvmaN923infr1hOfyrg==}
+  '@commitlint/cli@21.3.0':
+    resolution: {integrity: sha512-64hJOwbVJJHG22QtHtJyyvksh9cvNN8fS6LhazEayjaR0vY20uug9RL5wMqyA7FV5sqfXC5PunyPMsxHqATRPA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  '@commitlint/config-conventional@21.2.4':
-    resolution: {integrity: sha512-IRldtwgNmR0SySR7wizFbhRmq45lPt6H3XCNTMyVN7jrPLgi8JlTRR6Eg1HLWUQt9P1Lh3k6eY25ilDa47EE6w==}
+  '@commitlint/config-conventional@21.3.0':
+    resolution: {integrity: sha512-jWTouDSbhDqlJyJCN3RW0v7nxhU28MsUb5Gsrp8An6W4Xqa3GkrvjMdRbnoVX7S8oVgHy12p8Pmq2r8PCPOQ7w==}
     engines: {node: '>=22.12.0'}
 
   '@commitlint/config-validator@21.3.0':
@@ -4510,9 +4510,9 @@ snapshots:
       js-yaml: 4.3.3
       markdown-it: 14.3.4
 
-  '@commitlint/cli@21.2.4(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(typescript@6.0.3)':
+  '@commitlint/cli@21.3.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(typescript@6.0.3)':
     dependencies:
-      '@commitlint/config-conventional': 21.2.4
+      '@commitlint/config-conventional': 21.3.0
       '@commitlint/format': 21.3.0
       '@commitlint/lint': 21.3.0
       '@commitlint/load': 21.3.0(typescript@6.0.3)
@@ -4525,7 +4525,7 @@ snapshots:
       - conventional-commits-parser
       - typescript
 
-  '@commitlint/config-conventional@21.2.4':
+  '@commitlint/config-conventional@21.3.0':
     dependencies:
       '@commitlint/types': 21.3.0
       conventional-changelog-conventionalcommits: 10.4.3
