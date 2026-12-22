@@ -653,7 +653,7 @@ watch(active, apply, { flush: 'post' })
 }
 
 .doc-head__title :deep(h1) {
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
 }
 
 .doc-head__title:empty {
@@ -747,7 +747,7 @@ watch(active, apply, { flush: 'post' })
   line-height: 1.25;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--gepardec-gray-muted);
+  color: var(--gepardec-ink-muted);
   transition: color 200ms ease;
 }
 
@@ -778,7 +778,7 @@ watch(active, apply, { flush: 'post' })
 /* Read already: lit enough to count as ground covered, quiet enough that the
    cursor is the only thing the eye lands on. */
 .doc-entry--prior .doc-entry__row {
-  color: var(--gepardec-gray-text);
+  color: var(--gepardec-ink-soft);
 }
 
 .doc-entry--current .doc-entry__row {
@@ -793,7 +793,7 @@ watch(active, apply, { flush: 'post' })
 .doc-children {
   display: none;
   margin: 0.3rem 0 0.1rem 0.36rem;
-  border-left: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 1px solid rgba(var(--gepardec-ink-rgb), 0.16);
   padding-left: 0.55rem;
 }
 
@@ -812,7 +812,7 @@ watch(active, apply, { flush: 'post' })
   font-size: var(--gepardec-text-xs);
   line-height: 1.22;
   margin: 0.2rem 0;
-  color: var(--gepardec-gray-muted);
+  color: var(--gepardec-ink-muted);
   opacity: 0.75;
   transition: color 200ms ease, opacity 200ms ease;
 }
@@ -822,7 +822,7 @@ watch(active, apply, { flush: 'post' })
 }
 
 .doc-child--current {
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   opacity: 1;
 }
 
@@ -918,7 +918,7 @@ watch(active, apply, { flush: 'post' })
    title reads the same whichever level the step opens at. */
 .doc-flow :deep(h2) {
   font-size: var(--gepardec-text-lg);
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   line-height: 1.18;
   margin: 0 0 0.4rem;
 }
@@ -948,7 +948,7 @@ watch(active, apply, { flush: 'post' })
 .doc-flow :deep(p) {
   margin: 0 0 0.5em;
   line-height: 1.45;
-  color: var(--gepardec-gray-text);
+  color: var(--gepardec-ink-soft);
 }
 
 .doc-flow :deep(ul),

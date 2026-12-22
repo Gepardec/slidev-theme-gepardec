@@ -8,6 +8,7 @@ own source or demo decks are at hand while you are writing a deck.
 
 - [The headline rule](#the-headline-rule) — applies to every layout
 - [How much fits on a slide](#how-much-fits-on-a-slide) — applies to every layout
+- [Light decks](#light-decks) — applies to every layout
 - [cover](#cover) · [section](#section) · [agenda](#agenda) · [default](#default)
 - [quadrants](#quadrants) · [two-cols](#two-cols) · [two-cols-header](#two-cols-header)
 - [statement](#statement) · [contact](#contact) · [conversation](#conversation)
@@ -27,7 +28,7 @@ How that heading is rendered differs, and this is the part people get wrong:
 | `document` | The document's name, small, in the status line above the stage |
 | `cover` | *Titel* — far larger, uppercase |
 | `section` | *Titel*, centred vertically |
-| `statement` | A sentence, upright, white, **bold runs go yellow** |
+| `statement` | A sentence, upright, in body-copy colour, **bold runs go yellow** |
 | `two-cols` | Nothing special — it has no headline slot at all |
 
 A slide is a Vue template once Slidev has parsed the markdown, so anything in
@@ -79,6 +80,33 @@ inside it parsing as markdown:
 
 A deck where every slide carries `gepardec-text-sm` is a deck with too much on
 its slides. Split it instead.
+
+---
+
+## Light decks
+
+The theme is dark by default. A white deck is Slidev's own setting, in the
+headmatter — not a theme prop, and not per slide:
+
+```yaml
+---
+theme: '@gepardec/slidev-theme-gepardec'
+colorSchema: light
+---
+```
+
+- Regular copy turns black. Highlights keep the brand yellow: headlines,
+  **bold**, links, `//` markers, table headers.
+- `cover`, `section` and `contact` **stay dark** on a light deck — the cheetah
+  sujet is drawn on black. Every other layout follows the deck. There is no
+  way to make one of those three white, or another layout dark; that follows
+  the master.
+- Code blocks, Mermaid diagrams and the footer logo follow on their own, and
+  white slides carry no corner spots — the three dark ones keep theirs. Do not add `style` lines or colours to make a diagram or a
+  slide "work on white".
+- `colorSchema: auto` follows the viewer's system setting and Slidev's
+  dark-mode toggle (Mermaid diagrams pick their palette at page load and keep
+  it until a reload); `dark` (or leaving it out) is the default.
 
 ---
 
@@ -148,11 +176,12 @@ The standard content slide, and the right answer unless a slide genuinely needs
 a different shape. Headline, then ordinary markdown.
 
 - Bullets take the yellow `//` marker; nested bullets step down and dim.
-- **Bold** carries brand yellow, *italic* stays white. Body copy is already
-  italic, so `*emphasis*` inverts and sets upright; inside a `ChatTurn`, whose
-  body is upright, it sets italic.
-- The first paragraph after the headline is set a step larger and in grey — a
-  lead line. Later paragraphs are ordinary body copy.
+- **Bold** carries brand yellow, *italic* stays in body-copy colour. Body copy
+  is already italic, so `*emphasis*` inverts and sets upright; inside a
+  `ChatTurn`, whose body is upright, it sets italic.
+- The first paragraph after the headline is set a step larger and in grey
+  (black on a light deck) — a lead line. Later paragraphs are ordinary body
+  copy.
 - Five bullets is comfortable, eight is the limit. See
   [How much fits on a slide](#how-much-fits-on-a-slide).
 - Tables, ordered lists, blockquotes and fenced code are all styled — see
@@ -259,7 +288,8 @@ layout: statement
 # Migration ist ein Weg, kein **Ereignis.**
 ```
 
-- Set upright and white; the **bold** runs take the brand yellow.
+- Set upright in body-copy colour (white, black on a light deck); the **bold**
+  runs take the brand yellow.
 
 ## contact
 

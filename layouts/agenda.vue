@@ -88,7 +88,7 @@ import CornerSpots from '../components/CornerSpots.vue'
   font-style: italic;
   font-weight: 400;
   line-height: 1.15;
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   counter-increment: agenda-item;
 }
 

@@ -2,12 +2,13 @@
 
 A [Slidev](https://sli.dev) theme matching the Gepardec brand:
 
-- Pure black background, Gepardec yellow (`#FFC800`) accents
+- Pure black background, Gepardec yellow (`#FFC800`) accents — or a white
+  ground with black copy, via Slidev's own `colorSchema: light`
 - Italic condensed typography (Barlow Semi Condensed) + JetBrains Mono for code,
   bundled with the theme — decks render and export offline, no Google Fonts request
 - `*Emphasis*` inverts against the italic body copy and sets upright
-- `//` bullet markers in yellow, white content text
-- `gepardec` logo and corner spots on every slide; cheetah sujet on cover/section/contact
+- `//` bullet markers in yellow, white content text (black on a light deck)
+- `gepardec` logo on every slide, corner spots on every dark one; cheetah sujet on cover/section/contact
 - No bordered content boxes — clean, minimal aesthetic
 
 ## Layouts
@@ -27,7 +28,7 @@ A [Slidev](https://sli.dev) theme matching the Gepardec brand:
 | `document`   | A long markdown document, section by section down an index rail. |
 
 Every layout carries the footer logo and the corner spots, as the corporate
-master does. `cover`, `section`, and `contact` add the cheetah sujet — all three
+master does — on a light deck the spots are left off every white slide. `cover`, `section`, and `contact` add the cheetah sujet — all three
 share the master's single background placement, from one `CheetahSujet`
 component.
 
@@ -36,7 +37,7 @@ the slide, before any `::slot::` marker. `default`, `agenda`, `quadrants` and
 `contact` render it as the master's content headline: uppercase, 3.445rem,
 weight 400. `cover` and `section` set their far larger *Titel* instead —
 uppercase too on `cover`, as the master has it — and `statement` sets a
-sentence, upright in white. `document` keeps it as the slide's heading but sets
+sentence, upright in the body-copy colour. `document` keeps it as the slide's heading but sets
 it small, in the status line above the stage, so the document gets the height.
 `two-cols` is the exception: it follows Slidev's
 own slot contract, which has no headline above the columns — use
@@ -95,7 +96,8 @@ The official Gepardec assets are bundled inside the theme at `assets/`:
   `contact` (transparent PNG source, exported as WebP with its alpha intact)
 - `assets/ascii-sujet.webp` — the same face rendered in ASCII, selectable on
   `section` slides with `variant: ascii`
-- `assets/logo.png` — footer wordmark
+- `assets/logo.png` — footer wordmark, the negative rendering for a dark ground
+- `assets/logo-positive.png` — the positive rendering for a light ground
 - `assets/spots.png` — corner decoration
 
 They are imported by the Vue components (`CheetahSujet`, `GepardecLogo`,
@@ -584,17 +586,45 @@ Standard Markdown is themed automatically — no extra components required:
 - **Ordered lists** keep their numbers, tinted yellow
 - **Task lists** (`- [ ]`, `- [x]`) put a yellow box where the `//` marker
   would be; done items fill it and dim to grey
-- **Inline `code`** is yellow on a subtle yellow-tinted background
-- **Code blocks** get a dark background with a yellow left border, syntax
+- **Inline `code`** is yellow on a subtle yellow-tinted background (black on a
+  light deck, where yellow type on the tint would not read)
+- **Code blocks** get a dark background (light on a light deck) with a yellow left border, syntax
   highlighting via Shiki (`vitesse-dark` / `vitesse-light`), and support
   line-highlight markers like ` ```java {1,3-5} `
-- **Mermaid diagrams** render on the black ground with grey node borders,
+- **Mermaid diagrams** render on the slide's ground with grey node borders,
   yellow edges and Barlow labels — flowcharts and sequence diagrams alike, with
   no `style` lines in the diagram. The theme pins Mermaid's classic look and
   dagre layout, so decks render the same on Mermaid 11 and 12
 - **Tables** get yellow header text and thin dividers
 - **Blockquotes** get a yellow left border
 - **Links** are yellow with a subtle underline
+
+## Light decks
+
+The theme is dark by default. For the white Gepardec ground, set Slidev's own
+`colorSchema` in the deck's headmatter:
+
+```md
+---
+theme: '@gepardec/slidev-theme-gepardec'
+colorSchema: light
+---
+```
+
+Regular copy turns black; highlights keep the brand yellow — headlines,
+`**bold**`, links, the `//` markers, table headers. Code blocks, Mermaid
+diagrams and the footer logo switch with it, and the corner spots are left
+off. The footer carries the master's positive logo, which has no tagline under
+the wordmark.
+
+`cover`, `section` and `contact` **stay dark** on a light deck, as they do in
+the master: the cheetah sujet is drawn on black and dissolves into it. Every
+other layout follows the deck.
+
+`colorSchema: auto` works too — the deck then follows the viewer's system
+setting and Slidev's dark-mode toggle. Mermaid diagrams are the exception:
+Slidev reads the theme's Mermaid setup once per page load, so after toggling
+mid-session they keep the palette they loaded with until the page reloads.
 
 ## Type scale
 
@@ -652,7 +682,9 @@ the class is a deck with too much on its slides.
 
 ### CSS variables
 
-All theme colors and fonts are CSS variables defined in `styles/layout.css`:
+All theme colors and fonts are CSS variables defined in `styles/layout.css`.
+The brand palette is fixed; the colours that differ between a dark and a light
+deck are tokens that the colour schema sets, and every rule reads those:
 
 ```css
 :root {
@@ -663,6 +695,17 @@ All theme colors and fonts are CSS variables defined in `styles/layout.css`:
   --gepardec-rule:   rgba(var(--gepardec-yellow-rgb), 0.25);
   --gepardec-font-display: 'Barlow Semi Condensed', system-ui, sans-serif;
   --gepardec-font-mono:    'JetBrains Mono', ui-monospace, monospace;
+  /* ... */
+}
+
+/* Dark values; `html:not(.dark)` restates them for a light deck, and
+   `.gepardec-dark` back for the slides that always stay dark. */
+:root,
+.gepardec-dark {
+  --gepardec-surface:    var(--gepardec-black);  /* the slide ground */
+  --gepardec-ink:        var(--gepardec-white);  /* body copy */
+  --gepardec-ink-soft:   var(--gepardec-gray-text);  /* lead, nested lists */
+  --gepardec-ink-muted:  var(--gepardec-gray-muted); /* captions */
   /* ... */
 }
 ```

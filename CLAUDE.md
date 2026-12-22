@@ -32,6 +32,12 @@ official renderings picked with `variant`; geometry is measured off the
 corporate master, not chosen. Assets import through Vite's pipeline so they
 resolve wherever the theme is consumed from — never reference a path.
 
+**Colour goes through the schema tokens.** The theme follows Slidev's own
+`colorSchema` (dark by default, `light` for the white ground). Rules read
+`--gepardec-surface`, `--gepardec-ink*` and friends, never `--gepardec-black`
+or `--gepardec-white` directly, or a rule silently stays dark on a white deck.
+`cover`, `section` and `contact` stay dark on every deck via `gepardec-dark`.
+
 ## Commits and release
 
 Conventional commits, enforced by commitlint on `commit-msg`. Pushing `feat:`

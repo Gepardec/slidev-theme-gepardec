@@ -14,7 +14,7 @@
     "assets",
     "example.md"
   ],
-  "description": "Gepardec-branded Slidev theme — black background, gepardec yellow accents, italic condensed typography, // bullet markers.",
+  "description": "Gepardec-branded Slidev theme — black or white ground, gepardec yellow accents, italic condensed typography, // bullet markers.",
   "keywords": [
     "slidev-theme",
     "slidev",
@@ -55,8 +55,9 @@
   },
   "//": "Learn more: https://sli.dev/guide/write-theme.html",
   "slidev": {
-    "colorSchema": "dark",
+    "colorSchema": "both",
     "defaults": {
+      "colorSchema": "dark",
       "fonts": {
         "sans": "Barlow Semi Condensed",
         "mono": "JetBrains Mono",

@@ -6,8 +6,8 @@ allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 
 # Slidev theme: Gepardec
 
-A Slidev theme matching the Gepardec brand: pure black background, Gepardec
-yellow (`#FFC800`) accents, italic condensed Barlow Semi Condensed with
+A Slidev theme matching the Gepardec brand: pure black background — or white,
+with `colorSchema: light` in the headmatter — Gepardec yellow (`#FFC800`) accents, italic condensed Barlow Semi Condensed with
 JetBrains Mono for code, yellow `//` bullet markers. The logo and corner spots
 sit on every slide; `cover`, `section` and `contact` add the cheetah sujet.
 

@@ -1,5 +1,5 @@
 /* ============================================================
-   Gepardec code styling — dark blocks, yellow accents
+   Gepardec code styling — blocks on the code ground, yellow accents
 
    Everything here hangs off the classes and custom properties Slidev exposes
    for themes: `.slidev-code` on the rendered <pre>, `.slidev-code-highlighted`
@@ -16,7 +16,7 @@
 
 .slidev-layout :not(pre) > code {
   background: rgba(var(--gepardec-yellow-rgb), 0.1);
-  color: var(--gepardec-yellow);
+  color: var(--gepardec-code-inline);
   padding: 0.1em 0.4em;
   border-radius: 3px;
   /* Not the 0.9em that suits a normal-width body face. This theme's is

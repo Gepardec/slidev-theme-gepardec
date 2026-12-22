@@ -126,7 +126,7 @@ import CornerSpots from '../components/CornerSpots.vue'
   font-size: var(--gepardec-text-sm);
   line-height: 1.35;
   font-weight: 400;
-  color: var(--gepardec-white);
+  color: var(--gepardec-ink);
   margin: 0;
 }
 
