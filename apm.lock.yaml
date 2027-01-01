@@ -1,6 +1,8 @@
-lockfile_version: '1'
-generated_at: '2026-11-09T20:35:35.606090+00:00'
-apm_version: 0.35.0
+lockfile_version: '4'
+generated_at: '2027-01-01T10:59:04.811974+00:00'
+apm_version: 1.0.2
+manifest_targets:
+- claude
 dependencies:
 - repo_url: anthropics/skills
   name: skill-creator
@@ -11,19 +13,179 @@ dependencies:
   virtual_path: skills/skill-creator
   is_virtual: true
   package_type: claude_skill
-  content_hash: sha256:b2bfe91d69ca99994c0566baede889e7d2b9bb8791c6b6106c5d387392f717f6
+  deployed_files:
+  - .claude/skills/skill-creator
+  - .claude/skills/skill-creator/LICENSE.txt
+  - .claude/skills/skill-creator/SKILL.md
+  - .claude/skills/skill-creator/agents/analyzer.md
+  - .claude/skills/skill-creator/agents/comparator.md
+  - .claude/skills/skill-creator/agents/grader.md
+  - .claude/skills/skill-creator/assets/eval_review.html
+  - .claude/skills/skill-creator/eval-viewer/generate_review.py
+  - .claude/skills/skill-creator/eval-viewer/viewer.html
+  - .claude/skills/skill-creator/references/schemas.md
+  - .claude/skills/skill-creator/scripts/__init__.py
+  - .claude/skills/skill-creator/scripts/aggregate_benchmark.py
+  - .claude/skills/skill-creator/scripts/generate_report.py
+  - .claude/skills/skill-creator/scripts/improve_description.py
+  - .claude/skills/skill-creator/scripts/package_skill.py
+  - .claude/skills/skill-creator/scripts/quick_validate.py
+  - .claude/skills/skill-creator/scripts/run_eval.py
+  - .claude/skills/skill-creator/scripts/run_loop.py
+  - .claude/skills/skill-creator/scripts/utils.py
+  deployed_file_hashes:
+    .claude/skills/skill-creator/LICENSE.txt: sha256:bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362
+    .claude/skills/skill-creator/SKILL.md: sha256:dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf
+    .claude/skills/skill-creator/agents/analyzer.md: sha256:bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a
+    .claude/skills/skill-creator/agents/comparator.md: sha256:fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e
+    .claude/skills/skill-creator/agents/grader.md: sha256:57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a
+    .claude/skills/skill-creator/assets/eval_review.html: sha256:ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452
+    .claude/skills/skill-creator/eval-viewer/generate_review.py: sha256:fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb
+    .claude/skills/skill-creator/eval-viewer/viewer.html: sha256:a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa
+    .claude/skills/skill-creator/references/schemas.md: sha256:8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f
+    .claude/skills/skill-creator/scripts/__init__.py: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    .claude/skills/skill-creator/scripts/aggregate_benchmark.py: sha256:123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa
+    .claude/skills/skill-creator/scripts/generate_report.py: sha256:13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453
+    .claude/skills/skill-creator/scripts/improve_description.py: sha256:87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80
+    .claude/skills/skill-creator/scripts/package_skill.py: sha256:1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f
+    .claude/skills/skill-creator/scripts/quick_validate.py: sha256:67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365
+    .claude/skills/skill-creator/scripts/run_eval.py: sha256:43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f
+    .claude/skills/skill-creator/scripts/run_loop.py: sha256:7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21
+    .claude/skills/skill-creator/scripts/utils.py: sha256:3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1
+  content_hash: sha256:412558e2d4103a965f8bd319273797a4787f1d4635c2b16f1df0d77d7e0680f4
   is_dev: true
 - repo_url: slidevjs/slidev
   name: slidev
   host: github.com
-  resolved_commit: b547b48fe86b60bd3a502d4217b33840273667dd
-  resolved_ref: b547b48fe86b60bd3a502d4217b33840273667dd
+  resolved_commit: b524954557605bda412be4e42c1f46f950573fb3
+  resolved_ref: b524954557605bda412be4e42c1f46f950573fb3
   version: unknown
   virtual_path: skills/slidev
   is_virtual: true
   package_type: claude_skill
-  content_hash: sha256:98d331b3b8eb333250edcdc603a094d7c968f4b5397e54eeadacc95962f82d38
+  deployed_files:
+  - .claude/skills/slidev
+  - .claude/skills/slidev/LICENSE
+  - .claude/skills/slidev/README.md
+  - .claude/skills/slidev/SKILL.md
+  - .claude/skills/slidev/references/animation-click-marker.md
+  - .claude/skills/slidev/references/animation-drawing.md
+  - .claude/skills/slidev/references/animation-rough-marker.md
+  - .claude/skills/slidev/references/api-slide-hooks.md
+  - .claude/skills/slidev/references/build-og-image.md
+  - .claude/skills/slidev/references/build-pdf.md
+  - .claude/skills/slidev/references/build-remote-assets.md
+  - .claude/skills/slidev/references/build-seo-meta.md
+  - .claude/skills/slidev/references/code-groups.md
+  - .claude/skills/slidev/references/code-import-snippet.md
+  - .claude/skills/slidev/references/code-line-highlighting.md
+  - .claude/skills/slidev/references/code-line-numbers.md
+  - .claude/skills/slidev/references/code-magic-move.md
+  - .claude/skills/slidev/references/code-max-height.md
+  - .claude/skills/slidev/references/code-twoslash.md
+  - .claude/skills/slidev/references/core-animations.md
+  - .claude/skills/slidev/references/core-cli.md
+  - .claude/skills/slidev/references/core-components.md
+  - .claude/skills/slidev/references/core-exporting.md
+  - .claude/skills/slidev/references/core-frontmatter.md
+  - .claude/skills/slidev/references/core-global-context.md
+  - .claude/skills/slidev/references/core-headmatter.md
+  - .claude/skills/slidev/references/core-hosting.md
+  - .claude/skills/slidev/references/core-layouts.md
+  - .claude/skills/slidev/references/core-syntax.md
+  - .claude/skills/slidev/references/diagram-latex.md
+  - .claude/skills/slidev/references/diagram-mermaid.md
+  - .claude/skills/slidev/references/diagram-plantuml.md
+  - .claude/skills/slidev/references/editor-monaco-run.md
+  - .claude/skills/slidev/references/editor-monaco-write.md
+  - .claude/skills/slidev/references/editor-monaco.md
+  - .claude/skills/slidev/references/editor-prettier.md
+  - .claude/skills/slidev/references/editor-side.md
+  - .claude/skills/slidev/references/editor-vscode.md
+  - .claude/skills/slidev/references/layout-canvas-size.md
+  - .claude/skills/slidev/references/layout-content-fit.md
+  - .claude/skills/slidev/references/layout-draggable.md
+  - .claude/skills/slidev/references/layout-global-layers.md
+  - .claude/skills/slidev/references/layout-slots.md
+  - .claude/skills/slidev/references/layout-transform.md
+  - .claude/skills/slidev/references/layout-zoom.md
+  - .claude/skills/slidev/references/presenter-notes-ruby.md
+  - .claude/skills/slidev/references/presenter-recording.md
+  - .claude/skills/slidev/references/presenter-remote.md
+  - .claude/skills/slidev/references/presenter-timer.md
+  - .claude/skills/slidev/references/style-direction.md
+  - .claude/skills/slidev/references/style-icons.md
+  - .claude/skills/slidev/references/style-scoped.md
+  - .claude/skills/slidev/references/syntax-block-frontmatter.md
+  - .claude/skills/slidev/references/syntax-comark.md
+  - .claude/skills/slidev/references/syntax-frontmatter-merging.md
+  - .claude/skills/slidev/references/syntax-importing-slides.md
+  - .claude/skills/slidev/references/tool-eject-theme.md
+  - .claude/skills/slidev/references/tool-mcp.md
+  deployed_file_hashes:
+    .claude/skills/slidev/LICENSE: sha256:42ccc89fea49360da73708efaad553c018a4959baa1d7e51e4ff7b721e31b1a2
+    .claude/skills/slidev/README.md: sha256:4b64193e6effb7dbf68970304798a654725895a5aa25164f96aa716377e0a493
+    .claude/skills/slidev/SKILL.md: sha256:29b43fc372a71ee1886f559b1d48acd77992ac54ee11fc20e557124a5751c3a9
+    .claude/skills/slidev/references/animation-click-marker.md: sha256:ca20897bad85b12e976bbb4161597b0dcc4c5a9cf604d69d13cc0bdc922696eb
+    .claude/skills/slidev/references/animation-drawing.md: sha256:5fd91b06a9fa0c7a47e20c6eb7fdc4d7bd31de88c4ad792132cf721ab884642e
+    .claude/skills/slidev/references/animation-rough-marker.md: sha256:ef8c8d007d0763288679a18892fcf7a013025adbbd78ea6d70b5b706f6af5ec0
+    .claude/skills/slidev/references/api-slide-hooks.md: sha256:1477fce45bb0c36a75976fe6d4e329da1b0c8b707c9c5cab15456a99d149f67c
+    .claude/skills/slidev/references/build-og-image.md: sha256:b47dd5bd8dc2123eb1cd1e4e1d35fa2b1ce63f206765751d9f8b6be9a386d9ba
+    .claude/skills/slidev/references/build-pdf.md: sha256:023e028653116dcbdc1d51c21b51d5a7139e3b4fbfea108bc8d9118e430157a5
+    .claude/skills/slidev/references/build-remote-assets.md: sha256:a0fa11b7ffde2c5264c1b2c2143a375fc103beee3a4dc97f140c71a319c95efd
+    .claude/skills/slidev/references/build-seo-meta.md: sha256:5188fb1378c640fe87714cbb72fb0de8ac9c82ef05c78f369cb87819feac3519
+    .claude/skills/slidev/references/code-groups.md: sha256:c46d38d1e3606961068d264492474e61cbb636deb9c4f064802c81011ebc2328
+    .claude/skills/slidev/references/code-import-snippet.md: sha256:3f794e2387c70415f436ce70b248a6101122fa2b6e2dd983b3557a97f5e58510
+    .claude/skills/slidev/references/code-line-highlighting.md: sha256:4571a5faf1111fd4bf0a30d331cfa5623d4052cc084ee83831e02abb6873968f
+    .claude/skills/slidev/references/code-line-numbers.md: sha256:f69d767362dc135062899bb15037aba8f2be78e428daff55c4863732b1584858
+    .claude/skills/slidev/references/code-magic-move.md: sha256:2378e0aa7422dffc45fa2b2a4e83c9528eb978d021da5697eadfafd2eba45cf8
+    .claude/skills/slidev/references/code-max-height.md: sha256:c77e9c63086dd8b2b2083b2d76cc60e347cf50a3cb097060cb440fd1c7bc55dd
+    .claude/skills/slidev/references/code-twoslash.md: sha256:12d80b5fbdd8fcf1a60e8a97d2cbb6861745d9839aa6d5c826d28550a771b3b7
+    .claude/skills/slidev/references/core-animations.md: sha256:59fe2f2189225f0c3ac9d9cdfc0167f4e0263257786f1475bd51ef1eafb27515
+    .claude/skills/slidev/references/core-cli.md: sha256:ef20d2a8b7bb2b18e243b348d414edb19f4338a98e6ff60d9f8d62a137433054
+    .claude/skills/slidev/references/core-components.md: sha256:d5da97dab18c9a5a2a2c9a51ac79c9e2cf73e821a0abeaa52c703d1d3e8ec8f4
+    .claude/skills/slidev/references/core-exporting.md: sha256:e6c7d7099a2da31b18289b91767bc4a429a98af833b1e77c0e916bcc9424c14a
+    .claude/skills/slidev/references/core-frontmatter.md: sha256:ba4a45aa33d002a2b56cf6ced5f3e012fc19cd88e9ea88a0dac8c404e20de06d
+    .claude/skills/slidev/references/core-global-context.md: sha256:1bd3884b31819b9cb4b7957000d06dcbf56678b742aa1aa6bbc7145b4f8ff98d
+    .claude/skills/slidev/references/core-headmatter.md: sha256:5e4d7c8faf9e37c5618d3cd571cd0be9d7a560cf8c170084349ba2f56506b9fa
+    .claude/skills/slidev/references/core-hosting.md: sha256:d5382efc5946de8b680407266327a44e22e6053ebb077a40f4264a78eaab6446
+    .claude/skills/slidev/references/core-layouts.md: sha256:1e8bf3236d0ed3c89681afa549fa9e4168a307fd1f074ff787f7faaf71c8768e
+    .claude/skills/slidev/references/core-syntax.md: sha256:486b2e45ceb03dee23d518ec3eba68a60242d9b7590a8b6f68586b5b5d8763b7
+    .claude/skills/slidev/references/diagram-latex.md: sha256:6fb51a8a3d5a1ab151e3d84950df0d38c609a30a53d82b1eb10dd0630369c093
+    .claude/skills/slidev/references/diagram-mermaid.md: sha256:e4ff8be7b77982d1c14843b09cbba6c652be2e5728cce0a6aa2c59198eb7ae7e
+    .claude/skills/slidev/references/diagram-plantuml.md: sha256:c006d564a031d1a76c6dc8d560c8bbafd14799512bf08d629f5e291f4413fc8b
+    .claude/skills/slidev/references/editor-monaco-run.md: sha256:f47be9b308f01006a95839eb6c54f94536e108af4f91909fa5d81e8856798221
+    .claude/skills/slidev/references/editor-monaco-write.md: sha256:fb17f1f5c8f40e53f12afc47a0dcf5e4530189ba3c8d9b1749e627d4c5589ab9
+    .claude/skills/slidev/references/editor-monaco.md: sha256:d54e5abbade63c837c9ab9c9515ceb5a0ceca157d2af3adbfbb84c68671833dc
+    .claude/skills/slidev/references/editor-prettier.md: sha256:126d048841dad13be1e1be7b2cff8c845bc0a78457c0f675b494b2815c0d94ca
+    .claude/skills/slidev/references/editor-side.md: sha256:0a5993ab5db99ae90ec83fa11e7bb53b4ed5baf4aa0d3dacc5a389e51f7547cf
+    .claude/skills/slidev/references/editor-vscode.md: sha256:43148a743c00f0204945c05caf0eea7aa2ecd60bd72f05743130fda188adec5a
+    .claude/skills/slidev/references/layout-canvas-size.md: sha256:2d17e65933c63a8b7e8a9bd9c5b73478d19332f4da25b26195aaeb5a1bd1953b
+    .claude/skills/slidev/references/layout-content-fit.md: sha256:6683b1c5a5c1bde5e1c1cd3e74af3639153fbdccaf17c77dec21196aa29b9cd5
+    .claude/skills/slidev/references/layout-draggable.md: sha256:cedf74ff840326b336f5846c7ec3603009fac2f8c126ee4a972a0b7d67b3019c
+    .claude/skills/slidev/references/layout-global-layers.md: sha256:9a2b1a5be0cc92dd1b63f4f089e4477032ea5c1905ca4ed786f5c297565cb20d
+    .claude/skills/slidev/references/layout-slots.md: sha256:b77222cc46ae53abe750aacb916822033ac220b41bbde5954824b534906e8d8e
+    .claude/skills/slidev/references/layout-transform.md: sha256:9b90789910bd3c7d252db0dbe83234519d7d522fa5a7a73856a0cf6be04f31f3
+    .claude/skills/slidev/references/layout-zoom.md: sha256:0bf5931b77a38d9b0b50b82a9e2ae9927b0a6d7139ff12b21341df5311e1ca3d
+    .claude/skills/slidev/references/presenter-notes-ruby.md: sha256:aeadf860f7f23c1a7fd199180ac519c2f8b9f9e8c0609578c909b52c0c9e99e0
+    .claude/skills/slidev/references/presenter-recording.md: sha256:d8bb708df3216a6ffebe28f4e32e12e8646f86277878e16fffa99406a89eee1d
+    .claude/skills/slidev/references/presenter-remote.md: sha256:dd6fed775e7f5667f999efd05ff9a23590045d2a829f7f6509876a20264015a3
+    .claude/skills/slidev/references/presenter-timer.md: sha256:a55337a0e7fb56c651b7dca6f4c9da7e7349081221e8ea59daf9576298d55cb3
+    .claude/skills/slidev/references/style-direction.md: sha256:aaa1a10000ef92f05b3d63c1e0126cd41aead53d72432261f541d72c9d57a381
+    .claude/skills/slidev/references/style-icons.md: sha256:881daa50e5c1bec53cbaaa93029a4b0ed12f9f6ea36b9ab645799ac3b4c1521b
+    .claude/skills/slidev/references/style-scoped.md: sha256:f2caa6d5a3482f1d9364b41e70217f2150950be51375c0472e2ea912cdae895f
+    .claude/skills/slidev/references/syntax-block-frontmatter.md: sha256:fafee6da3b24fe8dcc60b0c1b6e212859d2e047322dc5479ec2fef70ef35d2ce
+    .claude/skills/slidev/references/syntax-comark.md: sha256:89316f0e900d2c8262cab221549ffaf434b09eb092de5c8feb5881de774e6cc5
+    .claude/skills/slidev/references/syntax-frontmatter-merging.md: sha256:f92f3de298e7b6cdff5e085a4f1f9d2a154878e340063504bfd26a6c94fed336
+    .claude/skills/slidev/references/syntax-importing-slides.md: sha256:8d5981302686321b67562c63fe410fc87cd6ac8a4d87e59f64527ac8c02b8c84
+    .claude/skills/slidev/references/tool-eject-theme.md: sha256:c25fb0debc1af89bfe7aad1be3f09c67a9f97eafb051cb852063eaf1c9b995b0
+    .claude/skills/slidev/references/tool-mcp.md: sha256:a07f1dc30c4a3eee2378cc30754b00b3289febd2b2cd90a8099c4cd4886aa95d
+  content_hash: sha256:8edd3fee3fe1efcd7445438e797e3c6daea74bb0092fcd2295652a2337c241e0
   is_dev: true
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:42ccc89fea49360da73708efaad553c018a4959baa1d7e51e4ff7b721e31b1a2
 deployments:
 - kind: project-relative
   target: claude
@@ -61,6 +223,699 @@ deployments:
   - .
   active_owner: .
   content_hash: sha256:e9a7b8b6856bf33fbf672e6803ab992854aebbcc4b1a64d5e450ee0410632078
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/agents/analyzer.md
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:bf68f4cac5a56c673a928c2e6d619586c5b93ea364026ab37547772cb45a663a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/agents/comparator.md
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:fe1fc9787c495d864c5d6eada47396478572325fde1b33a96d78bf4b849b7a3e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/agents/grader.md
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:57134da0c1a4eea33fbd74a1c9c44aa814f07d6bc64de303edb586f941e5d21a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/assets/eval_review.html
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:ce477dcc74dc1c0d1d3352646a79167b5a63634e936b1019160025065974e452
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/eval-viewer/generate_review.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:fc9d1b9243fe5ab6012ebd579bd76d0035de1b79fd3b969de114defab26478fb
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/eval-viewer/viewer.html
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:a53213426ee1100441d701a3a0d49cda7a842f992d2c36463f4d3cc0258575fa
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/references/schemas.md
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:8e8876180a8989b406a4d3edddf875b04cdfd5805cc8616686d552b11ce4455f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/__init__.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/aggregate_benchmark.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:123ef128ea5ccc01a4b1ac212ef5567f21e9c13d3d240609780beeb3200c49aa
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/generate_report.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:13df7118a3c50c83c4c3250a606d5f2b20b25a3d44cbc392b3d669ec75281453
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/improve_description.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:87d864570220b699fac52da309d2d6efdb060647bfebc74f768128e646accf80
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/package_skill.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:1a33059b0db1ef73375d46d513e5ea81369d2e8838c970597b0d52ddef8d1c0f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/quick_validate.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:67cf5703402013936c8fb75ad6a1afecd8841d45cc5e606b634eb05825fde365
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/run_eval.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:43e3b8f80dbf69c343967ba77e268fae991d9fa3ed68b32a0ff02532cd48657f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/run_loop.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:7bd6f674203168520517eec94c55f493c0d154339b061b4d7c0f0dad187d0f21
+- kind: project-relative
+  target: claude
+  value: .claude/skills/skill-creator/scripts/utils.py
+  runtime: null
+  scope: project
+  owners:
+  - anthropics/skills/skills/skill-creator
+  active_owner: anthropics/skills/skills/skill-creator
+  content_hash: sha256:3af8ae62c40c73ab712207436a0d9a981e845f25c5a7040229eb189cc8e45bb1
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:42ccc89fea49360da73708efaad553c018a4959baa1d7e51e4ff7b721e31b1a2
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/README.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:4b64193e6effb7dbf68970304798a654725895a5aa25164f96aa716377e0a493
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:29b43fc372a71ee1886f559b1d48acd77992ac54ee11fc20e557124a5751c3a9
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/animation-click-marker.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:ca20897bad85b12e976bbb4161597b0dcc4c5a9cf604d69d13cc0bdc922696eb
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/animation-drawing.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:5fd91b06a9fa0c7a47e20c6eb7fdc4d7bd31de88c4ad792132cf721ab884642e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/animation-rough-marker.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:ef8c8d007d0763288679a18892fcf7a013025adbbd78ea6d70b5b706f6af5ec0
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/api-slide-hooks.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:1477fce45bb0c36a75976fe6d4e329da1b0c8b707c9c5cab15456a99d149f67c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/build-og-image.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:b47dd5bd8dc2123eb1cd1e4e1d35fa2b1ce63f206765751d9f8b6be9a386d9ba
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/build-pdf.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:023e028653116dcbdc1d51c21b51d5a7139e3b4fbfea108bc8d9118e430157a5
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/build-remote-assets.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:a0fa11b7ffde2c5264c1b2c2143a375fc103beee3a4dc97f140c71a319c95efd
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/build-seo-meta.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:5188fb1378c640fe87714cbb72fb0de8ac9c82ef05c78f369cb87819feac3519
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/code-groups.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:c46d38d1e3606961068d264492474e61cbb636deb9c4f064802c81011ebc2328
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/code-import-snippet.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:3f794e2387c70415f436ce70b248a6101122fa2b6e2dd983b3557a97f5e58510
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/code-line-highlighting.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:4571a5faf1111fd4bf0a30d331cfa5623d4052cc084ee83831e02abb6873968f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/code-line-numbers.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:f69d767362dc135062899bb15037aba8f2be78e428daff55c4863732b1584858
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/code-magic-move.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:2378e0aa7422dffc45fa2b2a4e83c9528eb978d021da5697eadfafd2eba45cf8
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/code-max-height.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:c77e9c63086dd8b2b2083b2d76cc60e347cf50a3cb097060cb440fd1c7bc55dd
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/code-twoslash.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:12d80b5fbdd8fcf1a60e8a97d2cbb6861745d9839aa6d5c826d28550a771b3b7
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-animations.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:59fe2f2189225f0c3ac9d9cdfc0167f4e0263257786f1475bd51ef1eafb27515
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-cli.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:ef20d2a8b7bb2b18e243b348d414edb19f4338a98e6ff60d9f8d62a137433054
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-components.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:d5da97dab18c9a5a2a2c9a51ac79c9e2cf73e821a0abeaa52c703d1d3e8ec8f4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-exporting.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:e6c7d7099a2da31b18289b91767bc4a429a98af833b1e77c0e916bcc9424c14a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-frontmatter.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:ba4a45aa33d002a2b56cf6ced5f3e012fc19cd88e9ea88a0dac8c404e20de06d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-global-context.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:1bd3884b31819b9cb4b7957000d06dcbf56678b742aa1aa6bbc7145b4f8ff98d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-headmatter.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:5e4d7c8faf9e37c5618d3cd571cd0be9d7a560cf8c170084349ba2f56506b9fa
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-hosting.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:d5382efc5946de8b680407266327a44e22e6053ebb077a40f4264a78eaab6446
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-layouts.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:1e8bf3236d0ed3c89681afa549fa9e4168a307fd1f074ff787f7faaf71c8768e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/core-syntax.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:486b2e45ceb03dee23d518ec3eba68a60242d9b7590a8b6f68586b5b5d8763b7
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/diagram-latex.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:6fb51a8a3d5a1ab151e3d84950df0d38c609a30a53d82b1eb10dd0630369c093
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/diagram-mermaid.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:e4ff8be7b77982d1c14843b09cbba6c652be2e5728cce0a6aa2c59198eb7ae7e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/diagram-plantuml.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:c006d564a031d1a76c6dc8d560c8bbafd14799512bf08d629f5e291f4413fc8b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/editor-monaco-run.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:f47be9b308f01006a95839eb6c54f94536e108af4f91909fa5d81e8856798221
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/editor-monaco-write.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:fb17f1f5c8f40e53f12afc47a0dcf5e4530189ba3c8d9b1749e627d4c5589ab9
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/editor-monaco.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:d54e5abbade63c837c9ab9c9515ceb5a0ceca157d2af3adbfbb84c68671833dc
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/editor-prettier.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:126d048841dad13be1e1be7b2cff8c845bc0a78457c0f675b494b2815c0d94ca
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/editor-side.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:0a5993ab5db99ae90ec83fa11e7bb53b4ed5baf4aa0d3dacc5a389e51f7547cf
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/editor-vscode.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:43148a743c00f0204945c05caf0eea7aa2ecd60bd72f05743130fda188adec5a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/layout-canvas-size.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:2d17e65933c63a8b7e8a9bd9c5b73478d19332f4da25b26195aaeb5a1bd1953b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/layout-content-fit.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:6683b1c5a5c1bde5e1c1cd3e74af3639153fbdccaf17c77dec21196aa29b9cd5
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/layout-draggable.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:cedf74ff840326b336f5846c7ec3603009fac2f8c126ee4a972a0b7d67b3019c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/layout-global-layers.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:9a2b1a5be0cc92dd1b63f4f089e4477032ea5c1905ca4ed786f5c297565cb20d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/layout-slots.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:b77222cc46ae53abe750aacb916822033ac220b41bbde5954824b534906e8d8e
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/layout-transform.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:9b90789910bd3c7d252db0dbe83234519d7d522fa5a7a73856a0cf6be04f31f3
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/layout-zoom.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:0bf5931b77a38d9b0b50b82a9e2ae9927b0a6d7139ff12b21341df5311e1ca3d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/presenter-notes-ruby.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:aeadf860f7f23c1a7fd199180ac519c2f8b9f9e8c0609578c909b52c0c9e99e0
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/presenter-recording.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:d8bb708df3216a6ffebe28f4e32e12e8646f86277878e16fffa99406a89eee1d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/presenter-remote.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:dd6fed775e7f5667f999efd05ff9a23590045d2a829f7f6509876a20264015a3
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/presenter-timer.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:a55337a0e7fb56c651b7dca6f4c9da7e7349081221e8ea59daf9576298d55cb3
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/style-direction.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:aaa1a10000ef92f05b3d63c1e0126cd41aead53d72432261f541d72c9d57a381
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/style-icons.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:881daa50e5c1bec53cbaaa93029a4b0ed12f9f6ea36b9ab645799ac3b4c1521b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/style-scoped.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:f2caa6d5a3482f1d9364b41e70217f2150950be51375c0472e2ea912cdae895f
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/syntax-block-frontmatter.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:fafee6da3b24fe8dcc60b0c1b6e212859d2e047322dc5479ec2fef70ef35d2ce
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/syntax-comark.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:89316f0e900d2c8262cab221549ffaf434b09eb092de5c8feb5881de774e6cc5
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/syntax-frontmatter-merging.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:f92f3de298e7b6cdff5e085a4f1f9d2a154878e340063504bfd26a6c94fed336
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/syntax-importing-slides.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:8d5981302686321b67562c63fe410fc87cd6ac8a4d87e59f64527ac8c02b8c84
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/tool-eject-theme.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:c25fb0debc1af89bfe7aad1be3f09c67a9f97eafb051cb852063eaf1c9b995b0
+- kind: project-relative
+  target: claude
+  value: .claude/skills/slidev/references/tool-mcp.md
+  runtime: null
+  scope: project
+  owners:
+  - slidevjs/slidev/skills/slidev
+  active_owner: slidevjs/slidev/skills/slidev
+  content_hash: sha256:a07f1dc30c4a3eee2378cc30754b00b3289febd2b2cd90a8099c4cd4886aa95d
 local_deployed_files:
 - .claude/skills/gepardec-slidev-theme-dev
 - .claude/skills/gepardec-slidev-theme-dev/SKILL.md
